@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# GitHub hard-limits files above 100 MB. The latest v6 checkpoint is stored
+# as split chunks in this public export; use scripts/reassemble_checkpoint.sh.
+artifacts/ocr_slm_v6_switch/best.pt
